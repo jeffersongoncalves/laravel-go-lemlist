@@ -2,6 +2,10 @@
 
 # Laravel Go Lemlist
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lemlist?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lemlist/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lemlist/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lemlist/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lemlist?style=flat-square)](LICENSE.md)
+
 [lemlist](https://developer.lemlist.com) API client for [Laravel for Go](https://go.laravel.com): team, campaigns and stats, leads, unsubscribes, activities and webhooks.
 
 Go port of [jeffersongoncalves/laravel-lemlist](https://github.com/jeffersongoncalves/laravel-lemlist).
